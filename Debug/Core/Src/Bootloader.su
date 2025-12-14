@@ -1,0 +1,14 @@
+../Core/Src/Bootloader.c:28:11:BL_FeatchHostCommand	16	static
+../Core/Src/Bootloader.c:69:6:BL_SendMessage	112	static
+../Core/Src/Bootloader.c:80:13:BL_Get_Version	32	static
+../Core/Src/Bootloader.c:99:13:BL_Get_Help	32	static
+../Core/Src/Bootloader.c:124:13:BL_Get_Chip_Idendification_nNumber	32	static
+../Core/Src/Bootloader.c:144:13:BL_Flash_Erase	32	static
+../Core/Src/Bootloader.c:168:13:BL_Write_Data	32	static
+../Core/Src/Bootloader.c:242:16:BL_Address_Varification	24	static
+../Core/Src/Bootloader.c:258:17:BL_CRC_verfiy	40	static
+../Core/Src/Bootloader.c:279:13:BL_Send_ACK	24	static
+../Core/Src/Bootloader.c:286:13:BL_Send_NACK	16	static
+../Core/Src/Bootloader.c:291:16:Perform_Flash_Erase	40	static
+../Core/Src/Bootloader.c:339:16:FlashMemory_Paylaod_Write	48	static
+../Core/Src/Bootloader.c:366:6:Jump_Application	24	static,ignoring_inline_asm

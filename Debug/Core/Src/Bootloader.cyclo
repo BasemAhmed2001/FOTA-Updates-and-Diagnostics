@@ -1,0 +1,14 @@
+../Core/Src/Bootloader.c:28:11:BL_FeatchHostCommand	9
+../Core/Src/Bootloader.c:69:6:BL_SendMessage	1
+../Core/Src/Bootloader.c:80:13:BL_Get_Version	2
+../Core/Src/Bootloader.c:99:13:BL_Get_Help	2
+../Core/Src/Bootloader.c:124:13:BL_Get_Chip_Idendification_nNumber	2
+../Core/Src/Bootloader.c:144:13:BL_Flash_Erase	2
+../Core/Src/Bootloader.c:168:13:BL_Write_Data	3
+../Core/Src/Bootloader.c:242:16:BL_Address_Varification	5
+../Core/Src/Bootloader.c:258:17:BL_CRC_verfiy	3
+../Core/Src/Bootloader.c:279:13:BL_Send_ACK	1
+../Core/Src/Bootloader.c:286:13:BL_Send_NACK	1
+../Core/Src/Bootloader.c:291:16:Perform_Flash_Erase	6
+../Core/Src/Bootloader.c:339:16:FlashMemory_Paylaod_Write	3
+../Core/Src/Bootloader.c:366:6:Jump_Application	1
